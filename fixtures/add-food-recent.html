@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <title>MyFitnessPal Add Food Fixture</title>
+  </head>
+  <body>
+    <form action="/food/add_favorites" method="post">
+      <input name="authenticity_token" value="fixture-token" type="hidden">
+      <input name="meal" value="0" type="hidden">
+      <input name="date" value="2024-01-15" type="hidden">
+      <input name="favorites[50][food_id]" value="123" type="hidden">
+      <input name="favorites[50][checked]" type="checkbox">
+      Egg
+      <input name="favorites[50][quantity]" type="text">
+      <select name="favorites[50][weight_id]">
+        <option value="1">1 egg</option>
+        <option value="2">1 cup</option>
+      </select>
+      <input name="add" value="Add Checked" type="submit">
+    </form>
+  </body>
+</html>
